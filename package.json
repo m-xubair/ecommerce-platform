@@ -1,0 +1,29 @@
+{
+  "name": "tiktok-shops-manager",
+  "version": "1.0.0",
+  "description": "Comprehensive e-commerce management system for TikTok shops and Amazon accounts",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "setup-db": "cd server && npm run setup-db",
+    "seed": "cd server && npm run seed",
+    "clean-db": "cd server && node scripts/cleanDatabase.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "tiktok",
+    "amazon",
+    "inventory",
+    "management",
+    "dashboard"
+  ],
+  "author": "Your Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
